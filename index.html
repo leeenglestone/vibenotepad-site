@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Turn ideas into interactive web prototypes, refine them locally, and export production briefs with Vibe Notepad for Windows.">
+  <title>Vibe Notepad | Interactive prototyping for Windows</title>
+  <link rel="icon" href="vibe-notepad.png" type="image/png">
+  <link rel="stylesheet" href="styles.css?v=app-theme-1">
+<script src="site-theme.js?v=1"></script>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">
+        <img src="vibe-notepad.png" alt="" width="44" height="44">
+        Vibe Notepad
+      </div>
+      <label class="site-theme" hidden>Theme <select aria-label="Colour theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="intro-title">
+        <div>
+          <h1 id="intro-title">Interactive prototyping for Windows</h1>
+          <p>Turn ideas into interactive web prototypes, refine them locally, and export production briefs.</p>
+          <a class="button" href="#screenshots">Explore the screenshots</a>
+          <p class="release">Preview site. The Windows app is awaiting release.</p>
+        </div>
+        <figure>
+          <a href="workspace-light.webp" data-theme-image>
+            <picture><source media="(prefers-color-scheme: dark)" srcset="01-prototype-workspace.png"><img src="workspace-light.webp" width="1369" height="874" alt="Vibe Notepad workspace with the project file list" data-dark-src data-light-alt="Vibe Notepad workspace with the project file list" data-dark-alt="Vibe Notepad workspace showing the customer portal sample"></picture>
+          </a>
+          <figcaption>Explore the included customer portal sample or start a project of your own.</figcaption>
+        </figure>
+      </section>
+      <section class="screenshots" id="screenshots" aria-labelledby="screenshots-title">
+        <h2 id="screenshots-title">Screenshots</h2>
+        <div class="gallery">
+          <figure>
+            <a data-only-theme="dark" href="02-live-preview.png">
+              <img src="02-live-preview.png" width="1369" height="874" loading="lazy" alt="View the full-size screenshot of the live customer portal preview">
+            </a>
+            <figcaption>Preview desktop and mobile layouts, and test interactions with local JSON mock APIs.</figcaption>
+          </figure>
+          <figure>
+            <a data-only-theme="dark" href="03-source-editor.png">
+              <img src="03-source-editor.png" width="1369" height="874" loading="lazy" alt="View the full-size screenshot of the built-in source editor">
+            </a>
+            <figcaption>Edit HTML, CSS, JavaScript and JSON with the built-in Monaco editor.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="details" aria-labelledby="workflow-title">
+        <h2 id="workflow-title">From prototype to production brief</h2>
+        <p>Save checkpoints, compare versions and restore earlier work as your prototype evolves. When you’re ready, draft a specification for review and export Markdown, a prototype ZIP or a combined bundle.</p>
+        <p>Manual editing, previews and specification drafts work locally without an AI account. For AI assistance, connect your own supported provider or a local Ollama service.</p>
+        <p class="release">Requires Windows 10 version 2004 or later or Windows 11 (x64), and Microsoft Edge WebView2 Evergreen Runtime.</p>
+      </section>
+    </main>
+    <footer><a href="https://devnotepads.com/">Explore DevNotepads</a></footer>
+  </div>
+</body>
+</html>
