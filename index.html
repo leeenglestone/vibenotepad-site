@@ -8,6 +8,8 @@
   <link rel="icon" href="vibe-notepad.png" type="image/png">
   <link rel="stylesheet" href="styles.css?v=app-theme-1">
 <script src="site-theme.js?v=1"></script>
+<link rel="stylesheet" href="screenshot-viewer.css">
+<script src="screenshot-viewer.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -27,7 +29,7 @@
           <p class="release">Preview site. The Windows app is awaiting release.</p>
         </div>
         <figure>
-          <a href="workspace-light.webp" data-theme-image>
+          <a href="workspace-light.webp" data-theme-image data-screenshot>
             <picture><source media="(prefers-color-scheme: dark)" srcset="01-prototype-workspace.png"><img src="workspace-light.webp" width="1369" height="874" alt="Vibe Notepad workspace with the project file list" data-dark-src data-light-alt="Vibe Notepad workspace with the project file list" data-dark-alt="Vibe Notepad workspace showing the customer portal sample"></picture>
           </a>
           <figcaption>Explore the included customer portal sample or start a project of your own.</figcaption>
@@ -37,13 +39,13 @@
         <h2 id="screenshots-title">Screenshots</h2>
         <div class="gallery">
           <figure>
-            <a data-only-theme="dark" href="02-live-preview.png">
+            <a data-only-theme="dark" href="02-live-preview.png" data-screenshot>
               <img src="02-live-preview.png" width="1369" height="874" loading="lazy" alt="View the full-size screenshot of the live customer portal preview">
             </a>
             <figcaption>Preview desktop and mobile layouts, and test interactions with local JSON mock APIs.</figcaption>
           </figure>
           <figure>
-            <a data-only-theme="dark" href="03-source-editor.png">
+            <a data-only-theme="dark" href="03-source-editor.png" data-screenshot>
               <img src="03-source-editor.png" width="1369" height="874" loading="lazy" alt="View the full-size screenshot of the built-in source editor">
             </a>
             <figcaption>Edit HTML, CSS, JavaScript and JSON with the built-in Monaco editor.</figcaption>

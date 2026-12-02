@@ -1,0 +1,33 @@
+a[data-screenshot] { cursor: zoom-in; }
+a[data-screenshot]:focus-visible { outline: 3px solid Highlight; outline-offset: 4px; }
+.screenshot-trigger { display: block; min-width: 0; }
+.screenshot-viewer {
+  box-sizing: border-box;
+  width: max-content;
+  max-width: calc(100vw - 2rem);
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  padding: 0;
+  border: 1px solid GrayText;
+  border-radius: .75rem;
+  background: Canvas;
+  color: CanvasText;
+}
+.screenshot-viewer::backdrop { background: rgb(0 0 0 / 78%); }
+.screenshot-viewer-content { padding: .75rem; }
+.screenshot-viewer form { display: flex; justify-content: end; margin: 0 0 .75rem; }
+.screenshot-viewer button {
+  font: inherit;
+  padding: .45rem .8rem;
+  border: 1px solid GrayText;
+  border-radius: .4rem;
+  cursor: pointer;
+}
+.screenshot-viewer img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(1400px, calc(100vw - 3.65rem));
+  max-height: calc(100dvh - 7rem);
+  object-fit: contain;
+}
