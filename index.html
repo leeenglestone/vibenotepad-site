@@ -6,8 +6,8 @@
   <meta name="description" content="Turn ideas into interactive web prototypes, refine them locally, and export production briefs with Vibe Notepad for Windows.">
   <title>Vibe Notepad | Interactive prototyping for Windows</title>
   <link rel="icon" href="vibe-notepad.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=app-theme-1">
-<script src="site-theme.js?v=1"></script>
+  <link rel="stylesheet" href="styles.css?v=theme-toggle">
+<script src="site-theme.js?v=2"></script>
 <link rel="stylesheet" href="screenshot-viewer.css">
 <script src="screenshot-viewer.js" defer></script>
 </head>
@@ -18,7 +18,7 @@
         <img src="vibe-notepad.png" alt="" width="44" height="44">
         Vibe Notepad
       </div>
-      <label class="site-theme" hidden>Theme <select aria-label="Colour theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+      <button type="button" class="site-theme" role="switch" aria-checked="false" hidden>Dark mode<span class="theme-track" aria-hidden="true"></span></button>
     </header>
     <main>
       <section class="hero" aria-labelledby="intro-title">

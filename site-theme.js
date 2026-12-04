@@ -2,14 +2,16 @@
   const root = document.documentElement;
   const system = matchMedia('(prefers-color-scheme: dark)');
   const key = location.hostname.split('.')[0].replace('notepad', '-notepad') + '-theme';
-  let choice = 'system';
+  let choice;
+  let control;
   try {
     const saved = localStorage.getItem(key);
     if (saved === 'light' || saved === 'dark') choice = saved;
   } catch {}
   function update() {
-    const theme = choice === 'system' ? (system.matches ? 'dark' : 'light') : choice;
+    const theme = choice ?? (system.matches ? 'dark' : 'light');
     root.dataset.theme = theme;
+    control?.setAttribute('aria-checked', String(theme === 'dark'));
     for (const image of document.querySelectorAll('img[data-dark-src]')) {
       const dark = theme === 'dark';
       const source = image.previousElementSibling;
@@ -23,15 +25,11 @@
   update();
   system.addEventListener('change', update);
   document.addEventListener('DOMContentLoaded', () => {
-    const control = document.querySelector('.site-theme');
-    const picker = control.querySelector('select');
-    picker.value = choice;
-    picker.addEventListener('change', () => {
-      choice = picker.value;
-      try {
-        if (choice === 'system') localStorage.removeItem(key);
-        else localStorage.setItem(key, choice);
-      } catch {}
+    control = document.querySelector('.site-theme');
+    if (!control) return;
+    control.addEventListener('click', () => {
+      choice = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem(key, choice); } catch {}
       update();
     });
     control.hidden = false;

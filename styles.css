@@ -92,9 +92,13 @@ footer a { color: var(--accent); text-underline-offset: .2em; }
 [data-theme="dark"] { color-scheme: dark; }
 [data-theme="dark"] [data-only-theme="light"],
 [data-theme="light"] [data-only-theme="dark"] { display: none; }
-.site-theme { display: inline-flex; align-items: center; gap: .4rem; color: inherit; font-size: .875rem; white-space: nowrap; }
-.site-theme[hidden] { display: none; }
-.site-theme select { font: inherit; color: inherit; background: Canvas; color: CanvasText; border: 1px solid currentColor; border-radius: .35rem; padding: .25rem .4rem; }
 @media (max-width: 48rem) {
   header nav { flex-wrap: wrap; }
 }
+
+.site-theme { display: inline-flex; align-items: center; gap: .46rem; min-height: 2.35rem; padding: .25rem .15rem; font: inherit; font-size: .875rem; font-weight: 650; white-space: nowrap; color: inherit; background: transparent; border: 0; cursor: pointer; }
+.site-theme[hidden] { display: none; }
+.site-theme:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: .25rem; }
+.site-theme .theme-track { display: inline-flex; align-items: center; width: 1.95rem; height: 1.1rem; padding: .12rem; border: 1px solid currentColor; border-radius: 1rem; }
+.site-theme .theme-track::before { content: ""; width: .69rem; height: .69rem; border-radius: 50%; background: currentColor; }
+.site-theme[aria-checked="true"] .theme-track::before { margin-inline-start: auto; }
